@@ -1,0 +1,43 @@
+========================================
+CHNS Urbanization-Hypertension Analysis
+Date: 2026-06-02
+========================================
+
+=== 1. Loading data ===
+
+surveys_pub_12: 143564 x 19
+urban_11: 2207 x 20
+urban_11 columns: COMMID, STRATUM, T1, T2, T3, T4, wave, index, comm, denc, div, econ, health, house, market, soc, trans, edc, mart, sani
+index range: [14.26, 106.50]
+pexam_00: 110449 x 206
+educ_12: 134256 x 17
+
+=== 2. Building baseline cohort ===
+
+2011 respondents: 15725
+Age >= 45: 8417
+With urban index: 15723 (100.0%)
+
+Baseline hypertension: 3679 (100.0%)
+
+Baseline non-hypertensive cohort: 0
+
+=== 3. Building follow-up outcome ===
+
+Analysis sample: 0
+New HTN events: 0 (NaN%)
+Urban score: mean=NaN, range=[Inf, -Inf]
+
+=== 4. Final cleaning ===
+
+Final analysis sample: 0
+Events: 0 (NaN%)
+
+=== 5. Descriptive statistics ===
+
+# A tibble: 0 × 7
+# ℹ 7 variables: urban_q <int>, n <int>, age_mean <dbl>, male_pct <dbl>,
+#   edu_mean <dbl>, bmi_mean <dbl>, event_rate <dbl>
+
+=== 6. Linear Cox Regression ===
+

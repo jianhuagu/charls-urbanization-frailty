@@ -1,0 +1,1082 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "excalidraw-consort-skill",
+  "elements": [
+    {
+      "id": "r2",
+      "type": "rectangle",
+      "x": 100,
+      "y": 15,
+      "width": 320,
+      "height": 50,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "tl1",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "text",
+      "x": 105,
+      "y": 25,
+      "width": 310,
+      "height": 30,
+      "text": "CHNS 2009-2011 Urbanization and Hypertension",
+      "fontSize": 16,
+      "fontFamily": 2,
+      "strokeColor": "#000000",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "tl1",
+      "originalText": "CHNS 2009-2011 Urbanization and Hypertension",
+      "autoResize": true
+    },
+    {
+      "id": "l4",
+      "type": "line",
+      "x": 260,
+      "y": 65,
+      "width": 0,
+      "height": 35,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          35
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "r6",
+      "type": "rectangle",
+      "x": 100,
+      "y": 100,
+      "width": 320,
+      "height": 55,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "b05",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "text",
+      "x": 105,
+      "y": 107,
+      "width": 310,
+      "height": 40,
+      "text": "CHNS 2009 Respondents\nN = 12,178",
+      "fontSize": 15,
+      "fontFamily": 2,
+      "strokeColor": "#000000",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "b05",
+      "originalText": "CHNS 2009 Respondents\nN = 12,178",
+      "autoResize": true
+    },
+    {
+      "id": "r9",
+      "type": "rectangle",
+      "x": 100,
+      "y": 195,
+      "width": 320,
+      "height": 55,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "b18",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "text",
+      "x": 105,
+      "y": 202,
+      "width": 310,
+      "height": 40,
+      "text": "Age >= 45 Years\nN = 6,309",
+      "fontSize": 15,
+      "fontFamily": 2,
+      "strokeColor": "#000000",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "b18",
+      "originalText": "Age >= 45 Years\nN = 6,309",
+      "autoResize": true
+    },
+    {
+      "id": "r12",
+      "type": "rectangle",
+      "x": 100,
+      "y": 290,
+      "width": 320,
+      "height": 55,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "b211",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "t13",
+      "type": "text",
+      "x": 105,
+      "y": 297,
+      "width": 310,
+      "height": 40,
+      "text": "With Complete Baseline Data\nN = 6,230",
+      "fontSize": 15,
+      "fontFamily": 2,
+      "strokeColor": "#000000",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "b211",
+      "originalText": "With Complete Baseline Data\nN = 6,230",
+      "autoResize": true
+    },
+    {
+      "id": "r15",
+      "type": "rectangle",
+      "x": 100,
+      "y": 385,
+      "width": 320,
+      "height": 55,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "b314",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "t16",
+      "type": "text",
+      "x": 105,
+      "y": 392,
+      "width": 310,
+      "height": 40,
+      "text": "Non-Hypertensive at Baseline\nN = 3,745",
+      "fontSize": 15,
+      "fontFamily": 2,
+      "strokeColor": "#000000",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "b314",
+      "originalText": "Non-Hypertensive at Baseline\nN = 3,745",
+      "autoResize": true
+    },
+    {
+      "id": "r18",
+      "type": "rectangle",
+      "x": 100,
+      "y": 480,
+      "width": 320,
+      "height": 55,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "b417",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "t19",
+      "type": "text",
+      "x": 105,
+      "y": 487,
+      "width": 310,
+      "height": 40,
+      "text": "Followed Up in 2011\nN = 3,170",
+      "fontSize": 15,
+      "fontFamily": 2,
+      "strokeColor": "#000000",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "b417",
+      "originalText": "Followed Up in 2011\nN = 3,170",
+      "autoResize": true
+    },
+    {
+      "id": "r21",
+      "type": "rectangle",
+      "x": 100,
+      "y": 575,
+      "width": 320,
+      "height": 55,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "b520",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "t22",
+      "type": "text",
+      "x": 105,
+      "y": 582,
+      "width": 310,
+      "height": 40,
+      "text": "Complete Covariates\nN = 3,003",
+      "fontSize": 15,
+      "fontFamily": 2,
+      "strokeColor": "#000000",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "b520",
+      "originalText": "Complete Covariates\nN = 3,003",
+      "autoResize": true
+    },
+    {
+      "id": "r24",
+      "type": "rectangle",
+      "x": 100,
+      "y": 670,
+      "width": 320,
+      "height": 70,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "fn23",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "t25",
+      "type": "text",
+      "x": 105,
+      "y": 675,
+      "width": 310,
+      "height": 60,
+      "text": "Final Analysis Sample\nN = 3,003\nMale: 45.6% | Mean age: 57.3 | Mean urban score: 0.67",
+      "fontSize": 14,
+      "fontFamily": 2,
+      "strokeColor": "#000000",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "fn23",
+      "originalText": "Final Analysis Sample\nN = 3,003\nMale: 45.6% | Mean age: 57.3 | Mean urban score: 0.67",
+      "autoResize": true
+    },
+    {
+      "id": "r27",
+      "type": "rectangle",
+      "x": 100,
+      "y": 780,
+      "width": 320,
+      "height": 60,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "ot26",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "t28",
+      "type": "text",
+      "x": 105,
+      "y": 788,
+      "width": 310,
+      "height": 44,
+      "text": "2-Year Follow-up (2009-2011)\nOnset: 552 (18.4%)  |  Non-frail: 2,451 (81.6%)",
+      "fontSize": 14,
+      "fontFamily": 2,
+      "strokeColor": "#000000",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "ot26",
+      "originalText": "2-Year Follow-up (2009-2011)\nOnset: 552 (18.4%)  |  Non-frail: 2,451 (81.6%)",
+      "autoResize": true
+    },
+    {
+      "id": "l29",
+      "type": "line",
+      "x": 260,
+      "y": 155,
+      "width": 0,
+      "height": 17,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          17
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l30",
+      "type": "line",
+      "x": 260,
+      "y": 172,
+      "width": 250,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          250,
+          0
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "a31",
+      "type": "arrow",
+      "x": 510,
+      "y": 172,
+      "width": 20,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          0
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "strokeColor": "#000000",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l32",
+      "type": "line",
+      "x": 260,
+      "y": 172,
+      "width": 0,
+      "height": 23,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          23
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l33",
+      "type": "line",
+      "x": 260,
+      "y": 250,
+      "width": 0,
+      "height": 17,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          17
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l34",
+      "type": "line",
+      "x": 260,
+      "y": 267,
+      "width": 250,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          250,
+          0
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "a35",
+      "type": "arrow",
+      "x": 510,
+      "y": 267,
+      "width": 20,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          0
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "strokeColor": "#000000",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l36",
+      "type": "line",
+      "x": 260,
+      "y": 267,
+      "width": 0,
+      "height": 23,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          23
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l37",
+      "type": "line",
+      "x": 260,
+      "y": 345,
+      "width": 0,
+      "height": 17,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          17
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l38",
+      "type": "line",
+      "x": 260,
+      "y": 362,
+      "width": 250,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          250,
+          0
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "a39",
+      "type": "arrow",
+      "x": 510,
+      "y": 362,
+      "width": 20,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          0
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "strokeColor": "#000000",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l40",
+      "type": "line",
+      "x": 260,
+      "y": 362,
+      "width": 0,
+      "height": 23,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          23
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l41",
+      "type": "line",
+      "x": 260,
+      "y": 440,
+      "width": 0,
+      "height": 17,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          17
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l42",
+      "type": "line",
+      "x": 260,
+      "y": 457,
+      "width": 250,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          250,
+          0
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "a43",
+      "type": "arrow",
+      "x": 510,
+      "y": 457,
+      "width": 20,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          0
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "strokeColor": "#000000",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l44",
+      "type": "line",
+      "x": 260,
+      "y": 457,
+      "width": 0,
+      "height": 23,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          23
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l45",
+      "type": "line",
+      "x": 260,
+      "y": 535,
+      "width": 0,
+      "height": 17,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          17
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l46",
+      "type": "line",
+      "x": 260,
+      "y": 552,
+      "width": 250,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          250,
+          0
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "a47",
+      "type": "arrow",
+      "x": 510,
+      "y": 552,
+      "width": 20,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          0
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "strokeColor": "#000000",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l48",
+      "type": "line",
+      "x": 260,
+      "y": 552,
+      "width": 0,
+      "height": 23,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          23
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l49",
+      "type": "line",
+      "x": 260,
+      "y": 630,
+      "width": 0,
+      "height": 40,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          40
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l50",
+      "type": "line",
+      "x": 260,
+      "y": 740,
+      "width": 0,
+      "height": 40,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          40
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "r52",
+      "type": "rectangle",
+      "x": 525,
+      "y": 100,
+      "width": 200,
+      "height": 58,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "ex051",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "t53",
+      "type": "text",
+      "x": 530,
+      "y": 113,
+      "width": 190,
+      "height": 32,
+      "text": "Excluded (n=5,869)\nAge < 45 years",
+      "fontSize": 11,
+      "fontFamily": 2,
+      "strokeColor": "#000000",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "ex051",
+      "originalText": "Excluded (n=5,869)\nAge < 45 years",
+      "autoResize": true
+    },
+    {
+      "id": "r55",
+      "type": "rectangle",
+      "x": 525,
+      "y": 198,
+      "width": 200,
+      "height": 72,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "ex154",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "t56",
+      "type": "text",
+      "x": 530,
+      "y": 210,
+      "width": 190,
+      "height": 48,
+      "text": "Excluded (n=79)\nMissing BP / urban data\n",
+      "fontSize": 11,
+      "fontFamily": 2,
+      "strokeColor": "#000000",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "ex154",
+      "originalText": "Excluded (n=79)\nMissing BP / urban data\n",
+      "autoResize": true
+    },
+    {
+      "id": "r58",
+      "type": "rectangle",
+      "x": 525,
+      "y": 310,
+      "width": 200,
+      "height": 104,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "ex257",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "t59",
+      "type": "text",
+      "x": 530,
+      "y": 322,
+      "width": 190,
+      "height": 80,
+      "text": "Excluded (n=2,485)\nBaseline hypertension:\nSBP>=140 or DBP>=90\nor diagnosed/on medication\n(39.9%)",
+      "fontSize": 11,
+      "fontFamily": 2,
+      "strokeColor": "#000000",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "ex257",
+      "originalText": "Excluded (n=2,485)\nBaseline hypertension:\nSBP>=140 or DBP>=90\nor diagnosed/on medication\n(39.9%)",
+      "autoResize": true
+    },
+    {
+      "id": "r61",
+      "type": "rectangle",
+      "x": 525,
+      "y": 454,
+      "width": 200,
+      "height": 72,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "ex360",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "t62",
+      "type": "text",
+      "x": 530,
+      "y": 466,
+      "width": 190,
+      "height": 48,
+      "text": "Excluded (n=575)\nLost to follow-up in 2011\nNo BP measured",
+      "fontSize": 11,
+      "fontFamily": 2,
+      "strokeColor": "#000000",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "ex360",
+      "originalText": "Excluded (n=575)\nLost to follow-up in 2011\nNo BP measured",
+      "autoResize": true
+    },
+    {
+      "id": "r64",
+      "type": "rectangle",
+      "x": 525,
+      "y": 566,
+      "width": 200,
+      "height": 72,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "ex463",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "t65",
+      "type": "text",
+      "x": 530,
+      "y": 578,
+      "width": 190,
+      "height": 48,
+      "text": "Excluded (n=167)\nMissing covariates:\nBMI/education/smoking",
+      "fontSize": 11,
+      "fontFamily": 2,
+      "strokeColor": "#000000",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "ex463",
+      "originalText": "Excluded (n=167)\nMissing covariates:\nBMI/education/smoking",
+      "autoResize": true
+    }
+  ],
+  "appState": {
+    "viewBackgroundColor": "#ffffff",
+    "gridSize": null
+  }
+}
