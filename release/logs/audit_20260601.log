@@ -1,0 +1,196 @@
+========================================
+DATA AUDIT LOG
+Date: 2026-06-01
+Project: CHARLS Urbanization-Frailty
+========================================
+
+=== Step 1: File Inventory ===
+
+--- File: community_2011.dta ---
+  Format: Stata DTA
+  Rows: 454
+  Columns: 719
+  Size: 1.1 MB
+
+--- File: H_CHARLS_D_Data.dta ---
+  Format: Stata DTA
+  Rows: 25586
+  Columns: 3399
+  Size: 136.8 MB
+
+--- File: PSU_2011.dta ---
+  Format: Stata DTA
+  Rows: 450
+  Columns: 8
+  Size: 0.0 MB
+
+--- File: charls_city_list.csv ---
+  Format: CSV
+  Rows: 126
+  Columns: 5
+  Size: 0.0 MB
+
+=== Step 2: Variable Inventory ===
+
+--- community_2011.dta Variables ---
+Urbanization variables found: 15 / 15
+
+   variable                                                     label
+      jc001                                                Population
+      jc002               How Many of Them Have Non-Agriculture Hukou
+      jc006                                                   Migrant
+      jd001 How Many Households Were Engaged in Non-Agricultural Work
+      jd002                                           How Many GETIHU
+      jd003                                      How Many Enterprises
+      jd009                                    Average Monthly Salary
+      jb003                   How Many Bus Lines Run through this V/C
+    jf001s1                  Choose Which Types of Medical Facilities
+   jf002_1_                                        Does Your V/C Have
+ jf002_1_1_                                                  How Many
+    ja003_1                                      Square of Kilometers
+      ja011                                         Mu of Arable Land
+      ja014             How Many Construction Land at the End of 2010
+      jb001                                        Main Type of Roads
+           type n_miss pct_miss n_unique min_val max_val
+        numeric      1      0.2      331   40.00   44000
+        numeric      7      1.5      201    0.00   18046
+        numeric     27      5.9      120    0.00   35000
+        numeric    151     33.3       91    0.00    2800
+        numeric      8      1.8      120    0.00    3800
+        numeric      8      1.8       49    0.00     850
+        numeric    282     62.1       13    0.00      30
+        numeric      5      1.1       22 -999.00      32
+ haven_labelled    186     41.0        1    1.00       1
+ haven_labelled    184     40.5        2    1.00       2
+        numeric    411     90.5        6    1.00      10
+        numeric    216     47.6      147    0.01  540000
+        numeric    148     32.6      223    0.00   96000
+        numeric    147     32.4      136    1.00   37500
+ haven_labelled      0      0.0        4    1.00       5
+
+--- H_CHARLS_D_Data.dta Key Variables ---
+Key variables found: 31 / 31
+    variable           type n_miss pct_miss n_unique
+          ID      character      0      0.0    25586
+ communityID      character      0      0.0      450
+     h1rural haven_labelled   7878     30.8        2
+      r1agey        numeric   8053     31.5       82
+    ragender haven_labelled      8      0.0        2
+    raeduc_c haven_labelled     44      0.2       10
+     r1mstat haven_labelled   7890     30.8        6
+    r1dressa haven_labelled   8227     32.2        2
+     r1batha haven_labelled   8237     32.2        2
+      r1eata haven_labelled   8224     32.1        2
+      r1beda haven_labelled   8226     32.2        2
+    r1toilta haven_labelled   8226     32.2        2
+     r1urina haven_labelled   8230     32.2        2
+     r1shopa haven_labelled   8064     31.5        2
+    r1mealsa haven_labelled   8050     31.5        2
+     r1medsa haven_labelled   8065     31.5        2
+    r1moneya haven_labelled   8084     31.6        2
+     r1hibpe haven_labelled   8116     31.7        2
+     r1diabe haven_labelled   8178     32.0        2
+    r1hearte haven_labelled   8119     31.7        2
+    r1stroke haven_labelled   8060     31.5        2
+     r1lunge haven_labelled   8090     31.6        2
+    r1arthre haven_labelled   8062     31.5        2
+    r1cesd10        numeric   9549     37.3       31
+      r1mbmi        numeric  11955     46.7    12304
+    r1smoken haven_labelled   8679     33.9        2
+    r1drinkl haven_labelled   8034     31.4        2
+      r1work haven_labelled   8329     32.6        2
+      r1shlt haven_labelled  12973     50.7        5
+  r1hlthlm_c haven_labelled  14095     55.1        2
+    r1adla_c        numeric   8224     32.1        5
+                                                                      sample_vals
+             010104101001, 010104101002, 010104102001, 010104102002, 010104103001
+                                                                          0101041
+                                                                                1
+                                                               46, 48, 56, 59, 47
+                                                                             2, 1
+                                                                       1, 4, 5, 2
+                                                                             1, 3
+                                                                             0, 1
+                                                                             0, 1
+                                                                             0, 1
+                                                                             0, 1
+                                                                             0, 1
+                                                                             0, 1
+                                                                             0, 1
+                                                                             0, 1
+                                                                                0
+                                                                             0, 1
+                                                                             0, 1
+                                                                             1, 0
+                                                                                0
+                                                                                0
+                                                                             0, 1
+                                                                             0, 1
+                                                                   6, 0, 4, 3, 11
+ 19.9017124176025, 21.612813949585, 19.137939453125, 20.6640625, 17.5903778076172
+                                                                             0, 1
+                                                                             0, 1
+                                                                             0, 1
+                                                                          3, 4, 5
+                                                                             1, 0
+                                                                             0, 4
+
+=== Step 4: ID Consistency Check ===
+
+--- communityID overlap ---
+  Communities in individual data: 450
+  Communities in community data: 450
+  Overlapping: 450 (100.0% of individual, 100.0% of community)
+
+--- ID uniqueness in individual data ---
+  Unique IDs: 25586 / 25586 rows
+  Duplicate rows per ID: 1.00
+
+--- Wave/year variables ---
+  Found: rabyear, s1byear, s2byear, s3byear, s4byear, rafbyear, s1fbyear, s2fbyear, s3fbyear, s4fbyear, raidbyear, s1idbyear, s2idbyear, s3idbyear, s4idbyear, radyear, s1dyear
+
+=== Step 5: Frailty Index Item Availability ===
+
+FI items found: 16 / 16
+ variable n_miss pct_miss                 values
+ r1dressa   8227     32.2                   0, 1
+  r1batha   8237     32.2                   0, 1
+   r1eata   8224     32.1                   0, 1
+   r1beda   8226     32.2                   0, 1
+ r1toilta   8226     32.2                   0, 1
+  r1shopa   8064     31.5                   0, 1
+ r1mealsa   8050     31.5                   0, 1
+  r1medsa   8065     31.5                   0, 1
+ r1moneya   8084     31.6                   0, 1
+  r1hibpe   8116     31.7                   0, 1
+  r1diabe   8178     32.0                   0, 1
+ r1hearte   8119     31.7                   0, 1
+ r1stroke   8060     31.5                   0, 1
+  r1lunge   8090     31.6                   0, 1
+ r1arthre   8062     31.5                   0, 1
+ r1cesd10   9549     37.3 0, 1, 2, 3, 4, 5, 6, 7
+
+=== Step 6: Urban/Rural Distribution (h1rural) ===
+
+
+    0     1  <NA> 
+ 7171 10537  7878 
+
+  Urban: 28.0%
+
+=== Step 7: City Coverage ===
+
+  Cities: 126
+  Provinces: 28
+  Urban communities per city: mean=1.7, range=0-6
+
+========================================
+AUDIT SUMMARY
+========================================
+Files audited: 4
+Community urbanization variables: 15 / 15
+Individual key variables: 31 / 31
+FI items: 16 / 16
+Community overlap: 100.0%
+Merge feasibility: FEASIBLE
+========================================

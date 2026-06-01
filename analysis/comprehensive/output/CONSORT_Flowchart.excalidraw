@@ -1,0 +1,913 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "excalidraw-consort-skill",
+  "elements": [
+    {
+      "id": "r2",
+      "type": "rectangle",
+      "x": 100,
+      "y": 15,
+      "width": 320,
+      "height": 50,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "tl1",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "text",
+      "x": 105,
+      "y": 25,
+      "width": 310,
+      "height": 30,
+      "text": "CHARLS 2011-2018 Urbanization and Frailty",
+      "fontSize": 16,
+      "fontFamily": 2,
+      "strokeColor": "#000000",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "tl1",
+      "originalText": "CHARLS 2011-2018 Urbanization and Frailty",
+      "autoResize": true
+    },
+    {
+      "id": "l4",
+      "type": "line",
+      "x": 260,
+      "y": 65,
+      "width": 0,
+      "height": 35,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          35
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "r6",
+      "type": "rectangle",
+      "x": 100,
+      "y": 100,
+      "width": 320,
+      "height": 55,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "b05",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "text",
+      "x": 105,
+      "y": 107,
+      "width": 310,
+      "height": 40,
+      "text": "Total CHARLS Participants (2011-2018)\nN = 25,586",
+      "fontSize": 15,
+      "fontFamily": 2,
+      "strokeColor": "#000000",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "b05",
+      "originalText": "Total CHARLS Participants (2011-2018)\nN = 25,586",
+      "autoResize": true
+    },
+    {
+      "id": "r9",
+      "type": "rectangle",
+      "x": 100,
+      "y": 195,
+      "width": 320,
+      "height": 55,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "b18",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "text",
+      "x": 105,
+      "y": 202,
+      "width": 310,
+      "height": 40,
+      "text": "Age >= 45 Years\nN = 17,314",
+      "fontSize": 15,
+      "fontFamily": 2,
+      "strokeColor": "#000000",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "b18",
+      "originalText": "Age >= 45 Years\nN = 17,314",
+      "autoResize": true
+    },
+    {
+      "id": "r12",
+      "type": "rectangle",
+      "x": 100,
+      "y": 290,
+      "width": 320,
+      "height": 55,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "b211",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "t13",
+      "type": "text",
+      "x": 105,
+      "y": 297,
+      "width": 310,
+      "height": 40,
+      "text": "Non-Frail at Baseline (FI < 25)\nN = 15,034",
+      "fontSize": 15,
+      "fontFamily": 2,
+      "strokeColor": "#000000",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "b211",
+      "originalText": "Non-Frail at Baseline (FI < 25)\nN = 15,034",
+      "autoResize": true
+    },
+    {
+      "id": "r15",
+      "type": "rectangle",
+      "x": 100,
+      "y": 385,
+      "width": 320,
+      "height": 55,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "b314",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "t16",
+      "type": "text",
+      "x": 105,
+      "y": 392,
+      "width": 310,
+      "height": 40,
+      "text": "With Complete Urbanization Data\nN = 15,034",
+      "fontSize": 15,
+      "fontFamily": 2,
+      "strokeColor": "#000000",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "b314",
+      "originalText": "With Complete Urbanization Data\nN = 15,034",
+      "autoResize": true
+    },
+    {
+      "id": "r18",
+      "type": "rectangle",
+      "x": 100,
+      "y": 480,
+      "width": 320,
+      "height": 55,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "b417",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "t19",
+      "type": "text",
+      "x": 105,
+      "y": 487,
+      "width": 310,
+      "height": 40,
+      "text": "Complete Covariates\nN = 9,727",
+      "fontSize": 15,
+      "fontFamily": 2,
+      "strokeColor": "#000000",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "b417",
+      "originalText": "Complete Covariates\nN = 9,727",
+      "autoResize": true
+    },
+    {
+      "id": "r21",
+      "type": "rectangle",
+      "x": 100,
+      "y": 575,
+      "width": 320,
+      "height": 70,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "fn20",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "t22",
+      "type": "text",
+      "x": 105,
+      "y": 580,
+      "width": 310,
+      "height": 60,
+      "text": "Final Analysis Sample\nN = 9,727\nWomen: 49.6% | Mean age: 58.1 | Urban score: 0.24",
+      "fontSize": 14,
+      "fontFamily": 2,
+      "strokeColor": "#000000",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "fn20",
+      "originalText": "Final Analysis Sample\nN = 9,727\nWomen: 49.6% | Mean age: 58.1 | Urban score: 0.24",
+      "autoResize": true
+    },
+    {
+      "id": "r24",
+      "type": "rectangle",
+      "x": 100,
+      "y": 685,
+      "width": 320,
+      "height": 60,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "ot23",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "t25",
+      "type": "text",
+      "x": 105,
+      "y": 693,
+      "width": 310,
+      "height": 44,
+      "text": "7-Year Follow-up (2011-2018)\nOnset: 1,379 (14.2%)  |  Non-frail: 8,348 (85.8%)",
+      "fontSize": 14,
+      "fontFamily": 2,
+      "strokeColor": "#000000",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "ot23",
+      "originalText": "7-Year Follow-up (2011-2018)\nOnset: 1,379 (14.2%)  |  Non-frail: 8,348 (85.8%)",
+      "autoResize": true
+    },
+    {
+      "id": "l26",
+      "type": "line",
+      "x": 260,
+      "y": 155,
+      "width": 0,
+      "height": 17,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          17
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l27",
+      "type": "line",
+      "x": 260,
+      "y": 172,
+      "width": 250,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          250,
+          0
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "a28",
+      "type": "arrow",
+      "x": 510,
+      "y": 172,
+      "width": 20,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          0
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "strokeColor": "#000000",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l29",
+      "type": "line",
+      "x": 260,
+      "y": 172,
+      "width": 0,
+      "height": 23,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          23
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l30",
+      "type": "line",
+      "x": 260,
+      "y": 250,
+      "width": 0,
+      "height": 17,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          17
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l31",
+      "type": "line",
+      "x": 260,
+      "y": 267,
+      "width": 250,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          250,
+          0
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "a32",
+      "type": "arrow",
+      "x": 510,
+      "y": 267,
+      "width": 20,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          0
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "strokeColor": "#000000",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l33",
+      "type": "line",
+      "x": 260,
+      "y": 267,
+      "width": 0,
+      "height": 23,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          23
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l34",
+      "type": "line",
+      "x": 260,
+      "y": 345,
+      "width": 0,
+      "height": 17,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          17
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l35",
+      "type": "line",
+      "x": 260,
+      "y": 362,
+      "width": 250,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          250,
+          0
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "a36",
+      "type": "arrow",
+      "x": 510,
+      "y": 362,
+      "width": 20,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          0
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "strokeColor": "#000000",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l37",
+      "type": "line",
+      "x": 260,
+      "y": 362,
+      "width": 0,
+      "height": 23,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          23
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l38",
+      "type": "line",
+      "x": 260,
+      "y": 440,
+      "width": 0,
+      "height": 17,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          17
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l39",
+      "type": "line",
+      "x": 260,
+      "y": 457,
+      "width": 250,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          250,
+          0
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "a40",
+      "type": "arrow",
+      "x": 510,
+      "y": 457,
+      "width": 20,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          0
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "strokeColor": "#000000",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l41",
+      "type": "line",
+      "x": 260,
+      "y": 457,
+      "width": 0,
+      "height": 23,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          23
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l42",
+      "type": "line",
+      "x": 260,
+      "y": 535,
+      "width": 0,
+      "height": 40,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          40
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "l43",
+      "type": "line",
+      "x": 260,
+      "y": 645,
+      "width": 0,
+      "height": 40,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          40
+        ]
+      ],
+      "strokeColor": "#000000",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100
+    },
+    {
+      "id": "r45",
+      "type": "rectangle",
+      "x": 525,
+      "y": 100,
+      "width": 200,
+      "height": 72,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "ex044",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "t46",
+      "type": "text",
+      "x": 530,
+      "y": 112,
+      "width": 190,
+      "height": 48,
+      "text": "Excluded (n=8,272)\nAge < 45 years\nMissing age/FI data",
+      "fontSize": 11,
+      "fontFamily": 2,
+      "strokeColor": "#000000",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "ex044",
+      "originalText": "Excluded (n=8,272)\nAge < 45 years\nMissing age/FI data",
+      "autoResize": true
+    },
+    {
+      "id": "r48",
+      "type": "rectangle",
+      "x": 525,
+      "y": 212,
+      "width": 200,
+      "height": 72,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "ex147",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "t49",
+      "type": "text",
+      "x": 530,
+      "y": 224,
+      "width": 190,
+      "height": 48,
+      "text": "Excluded (n=2,280)\nFrail at baseline (FI >= 25)\n(13.2% of age >=45)",
+      "fontSize": 11,
+      "fontFamily": 2,
+      "strokeColor": "#000000",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "ex147",
+      "originalText": "Excluded (n=2,280)\nFrail at baseline (FI >= 25)\n(13.2% of age >=45)",
+      "autoResize": true
+    },
+    {
+      "id": "r51",
+      "type": "rectangle",
+      "x": 525,
+      "y": 324,
+      "width": 200,
+      "height": 72,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "ex250",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "t52",
+      "type": "text",
+      "x": 530,
+      "y": 336,
+      "width": 190,
+      "height": 48,
+      "text": "Excluded\nAll communities matched\nto city-level urbanization",
+      "fontSize": 11,
+      "fontFamily": 2,
+      "strokeColor": "#000000",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "ex250",
+      "originalText": "Excluded\nAll communities matched\nto city-level urbanization",
+      "autoResize": true
+    },
+    {
+      "id": "r54",
+      "type": "rectangle",
+      "x": 525,
+      "y": 436,
+      "width": 200,
+      "height": 88,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "ex353",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "t55",
+      "type": "text",
+      "x": 530,
+      "y": 448,
+      "width": 190,
+      "height": 64,
+      "text": "Excluded (n=5,307)\nMissing covariates:\nBMI, smoking, drinking,\nwork status, etc.",
+      "fontSize": 11,
+      "fontFamily": 2,
+      "strokeColor": "#000000",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "ex353",
+      "originalText": "Excluded (n=5,307)\nMissing covariates:\nBMI, smoking, drinking,\nwork status, etc.",
+      "autoResize": true
+    }
+  ],
+  "appState": {
+    "viewBackgroundColor": "#ffffff",
+    "gridSize": null
+  }
+}

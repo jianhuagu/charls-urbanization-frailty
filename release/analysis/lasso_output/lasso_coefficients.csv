@@ -1,0 +1,14 @@
+variable,coef,group
+jd001,-2.0838703095997952e-4,Low urbanization
+jd003,-0.012013851979181672,Low urbanization
+jb003,3.6733378856796984e-4,Low urbanization
+ja003_1,6.589165615978358e-6,Low urbanization
+ja011,2.844829035111796e-7,Low urbanization
+jc006,-5.06049034836491e-5,High urbanization
+jd001,-1.9286178787123818e-4,High urbanization
+jd002,-3.120986699663732e-4,High urbanization
+jb003,0.03422131163117687,High urbanization
+jf002_1_,0.1732295768940881,High urbanization
+ja003_1,-8.734241705863889e-7,High urbanization
+ja011,2.5563160311752926e-5,High urbanization
+jb001,0.06916941838036379,High urbanization

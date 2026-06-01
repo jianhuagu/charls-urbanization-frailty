@@ -1,0 +1,94 @@
+========================================
+DATA CLEANING LOG
+Date: 2026-06-01
+Project: CHARLS Urbanization-Frailty
+========================================
+
+=== STEP 1: Community Urbanization Index ===
+
+Raw community data: 454 x 719
+Urbanization variables selected: 15
+  jb003: -999 → NA
+
+Missing rates per variable:
+  jc001: 0.2%
+  jc002: 1.5%
+  jc006: 5.9%
+  jd001: 33.3%
+  jd002: 1.8%
+  jd003: 1.8%
+  jd009: 62.1%
+  jb003: 1.8%
+  jf001s1: 41.0%
+  jf002_1_: 40.5%
+  jf002_1_1_: 90.5%
+  ja003_1: 47.6%
+  ja011: 32.6%
+  ja014: 32.4%
+  jb001: 0.0%
+
+Low missing (keep): 13 vars
+  jc001, jc002, jc006, jd001, jd002, jd003, jb003, jf001s1, jf002_1_, ja003_1, ja011, ja014, jb001
+High missing (drop): 2 vars
+  jd009, jf002_1_1_
+
+Variables for entropy index: 13
+  jc001, jc002, jc006, jd001, jd002, jd003, jb003, jf001s1, jf002_1_, ja003_1, ja014, jb001, ja011_rev
+
+Community-level urbanization score:
+  Mean: 0.1462
+  SD: 0.0549
+  Range: [0.0126, 0.4263]
+  Communities with score: 454 / 454
+
+✅ Community data saved to intermediate/
+
+=== STEP 2: Frailty Index Construction ===
+
+Raw individual data: 25586 x 3399
+Key variables: 31 / 31
+FI: mean=11.26, median=7.06, frailty=8.1%
+✅ Individual FI data saved
+
+=== STEP 3: Baseline Non-Frail Cohort ===
+
+Excluded (age < 45 or missing): 8655
+Excluded (frail): 2013 (11.9%)
+Baseline non-frail: 14918
+
+=== STEP 3b: City-Level Urbanization Data ===
+
+City-level data loaded: 15265 x 6
+Columns: ID, urban_score, event, age, male, education
+Urban_score range: [0.0484, 0.4506]
+
+Merge to city-level urbanization:
+  Total baseline non-frail: 14918
+  Matched (has urban_score): 14624 (98.0%)
+  Unmatched: 294 (2.0%)
+  After filtering: 14624
+✅ Merged data saved
+
+=== STEP 4: Final Cleaning & Variable Construction ===
+
+BMI missing → imputed with median (23.1)
+Final analysis dataset: 14622 individuals
+  urban_score: mean=0.281, sd=0.065, range=[0.048, 0.451]
+  age: mean=58.1
+  female: 49.6%
+  frailty (baseline): 0.0%
+
+✅ Final data saved to data/processed/
+
+========================================
+EXCLUSION FLOW SUMMARY
+========================================
+  Raw individuals:           25586
+  Age < 45:               -  10668
+  Frail at baseline:      -   2013
+  No city urban score:    -    294
+  =================================
+  FINAL:                     14622
+  ( 57.1% of raw)
+========================================
+

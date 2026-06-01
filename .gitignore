@@ -1,0 +1,88 @@
+# ===== 原始数据（受数据使用协议保护）=====
+data/raw/
+data/intermediate/
+data/processed/
+
+# ===== CHARLS 原始调查数据文件夹 =====
+2011年全国基线调查/
+2013*/
+2014*/
+2015*/
+2018*/
+2020*/
+2008*/
+Harmonized\ CHARLS/
+CHARLS2013_Dataset/
+CHARLS2015r/
+CHARLS2020r/
+CHARLS_Life_History_Data/
+H_CHARLS_*/
+community/
+health_care_and_insurance/
+Blood/
+RCS_Output/
+Threshold_Analysis/
+reproduction/
+
+# ===== 大文件 =====
+*.dta
+*.sav
+
+# ===== Python/R 缓存 =====
+__pycache__/
+*.pyc
+.RData
+.Rhistory
+.Rapp.history
+.Renviron
+
+# ===== 系统 =====
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ===== IDE =====
+.Rproj.user
+.vscode/
+.idea/
+
+# ===== 临时 =====
+tmp/
+temp/
+
+# ===== 根目录中间文件（脚本/检查/临时）=====
+*.rds
+*.RDS
+*.svg
+*.tiff
+*.txt
+check_*.R
+check_*.py
+debug_*.R
+explore_*.R
+find_*.R
+test_*.R
+repro_*.R
+calc_*.R
+harmonize_*.R
+convert_*.R
+threshold_*.R
+table1_*.R
+subgroup_*.R
+psm_*.R
+forest_*.R
+rcs_*.R
+interaction*.R
+sem_*.R
+count_*.R
+map_*.R
+extract_*.py
+consort_*.py
+generate_*.py
+paper_*.txt
+Figure1_*
+Figure3_*
+Rplots*.pdf
+RJ-*.pdf
+charls_*.rds
+s12877-*.pdf
